@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Eyasin | Cyber Security Engineer</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #00ff66;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .glow-text {
+            text-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+        }
+        .glow-box {
+            border: 1px solid #00ff66;
+            box-shadow: 0 0 10px rgba(0, 255, 102, 0.2);
+        }
+        .glow-box:hover {
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.5);
+        }
+        .scanline {
+            width: 100%;
+            height: 100px;
+            z-index: 8;
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 255, 102, 0.1) 50%, rgba(0, 0, 0, 0) 100%);
+            opacity: 0.1;
+            position: absolute;
+            bottom: 100%;
+            pointer-events: none;
+            animation: scanline 8s linear infinite;
+        }
+        @keyframes scanline {
+            0% { top: 0%; }
+            100% { top: 100%; }
+        }
+    </style>
+</head>
+<body class="relative min-h-screen flex flex-col justify-between overflow-x-hidden">
+
+    <div class="scanline"></div>
+
+    <!-- Header Navigation -->
+    <header class="p-5 border-b border-green-500/30 flex justify-between items-center max-w-6xl mx-auto w-full">
+        <h1 class="text-xl font-bold tracking-widest glow-text"><i class="fa-solid fa-terminal"></i> EYASIN.SH</h1>
+        <nav class="space-x-4 text-sm">
+            <a href="#about" class="hover:underline hover:text-white transition">// About</a>
+            <a href="#skills" class="hover:underline hover:text-white transition">// Skills</a>
+            <a href="#contact" class="hover:underline hover:text-white transition">// Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="max-w-4xl mx-auto px-6 py-12 flex-grow flex flex-col justify-center">
+        <div class="mb-6">
+            <span class="text-xs bg-green-950 text-green-400 px-3 py-1 rounded border border-green-500/40">SYSTEM STATUS: ONLINE</span>
+        </div>
+
+        <!-- Profile Photo & Info Layout -->
+        <div class="flex flex-col md:flex-row items-center gap-8 mb-8" id="about">
+            <!-- Profile Image Holder -->
+            <div class="relative group shrink-0">
+                <div class="absolute -inset-0.5 bg-green-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                <img src="profile.jpg" alt="Md Eyasin Profile Photo" class="relative w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-2 border-green-400 shadow-lg bg-gray-900">
+            </div>
+
+            <div>
+                <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-3">
+                    Hello, World! I'm <span class="text-green-400 glow-text">Md Eyasin</span>
+                </h1>
+                <p class="text-lg text-gray-300 mb-2">
+                    Cyber Security Engineering Student at <span class="text-green-400 font-semibold">University of Frontier Technology, Bangladesh</span>.
+                </p>
+                <p class="text-sm text-gray-400 max-w-xl">
+                    Passionate about ethical hacking, network security, and low-level system exploration. Constantly learning and building secure software applications.
+                </p>
+            </div>
+        </div>
+
+        <!-- Terminal Effect -->
+        <div class="bg-black/80 rounded-lg p-4 border border-green-500/50 mb-8 font-mono text-sm">
+            <div class="flex items-center space-x-2 mb-2 border-b border-gray-800 pb-2">
+                <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                <span class="text-xs text-gray-500 ml-2">bash - terminal</span>
+            </div>
+            <p><span class="text-green-500">eyasin@root:~$</span> <span id="typed-text" class="text-white"></span><span class="animate-pulse">_</span></p>
+        </div>
+
+        <!-- Social & Contact Buttons -->
+        <div class="flex flex-wrap gap-4" id="contact">
+            <a href="https://github.com/2404032-ops" target="_blank" class="glow-box bg-green-950/40 hover:bg-green-900/60 text-green-400 px-5 py-2.5 rounded flex items-center gap-2 transition">
+                <i class="fa-brands fa-github"></i> GitHub Profile
+            </a>
+            <a href="https://www.facebook.com/share/18xzH5eW9q/" target="_blank" class="glow-box bg-green-950/40 hover:bg-green-900/60 text-green-400 px-5 py-2.5 rounded flex items-center gap-2 transition">
+                <i class="fa-brands fa-facebook"></i> Personal Profile
+            </a>
+            <a href="https://www.facebook.com/share/1ERNiE1HWS/" target="_blank" class="glow-box bg-green-950/40 hover:bg-green-900/60 text-green-400 px-5 py-2.5 rounded flex items-center gap-2 transition">
+                <i class="fa-solid fa-flag"></i> Facebook Page
+            </a>
+            <a href="mailto:e8197369@gmail.com" class="glow-box bg-green-950/40 hover:bg-green-900/60 text-green-400 px-5 py-2.5 rounded flex items-center gap-2 transition">
+                <i class="fa-solid fa-envelope"></i> Send Email
+            </a>
+        </div>
+    </main>
+
+    <!-- Skills Section -->
+    <section id="skills" class="max-w-4xl mx-auto px-6 py-8 w-full">
+        <h2 class="text-2xl font-bold text-white mb-6 border-b border-green-500/30 pb-2">// TECHNICAL SKILLS</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="glow-box p-4 rounded text-center bg-black/40">
+                <i class="fa-brands fa-linux text-3xl mb-2 text-green-400"></i>
+                <h3 class="font-bold text-white">Kali Linux</h3>
+                <p class="text-xs text-gray-400">Security & Pentesting</p>
+            </div>
+            <div class="glow-box p-4 rounded text-center bg-black/40">
+                <i class="fa-solid fa-code text-3xl mb-2 text-green-400"></i>
+                <h3 class="font-bold text-white">C++</h3>
+                <p class="text-xs text-gray-400">Data Structures & Logic</p>
+            </div>
+            <div class="glow-box p-4 rounded text-center bg-black/40">
+                <i class="fa-brands fa-java text-3xl mb-2 text-green-400"></i>
+                <h3 class="font-bold text-white">Java</h3>
+                <p class="text-xs text-gray-400">Object-Oriented Programming</p>
+            </div>
+            <div class="glow-box p-4 rounded text-center bg-black/40">
+                <i class="fa-brands fa-html5 text-3xl mb-2 text-green-400"></i>
+                <h3 class="font-bold text-white">HTML5 & Web</h3>
+                <p class="text-xs text-gray-400">Frontend Development</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-green-500/30 py-6 text-center text-xs text-gray-500">
+        <p>&copy; 2026 Md Eyasin. Built with HTML, Tailwind CSS & JavaScript.</p>
+    </footer>
+
+    <!-- JavaScript Typing Animation -->
+    <script>
+        const commands = [
+            "whoami",
+            "cat education.txt -> Cyber Security Engineering Student",
+            "cat tools.txt -> Kali Linux, Terminal, C++, Java, HTML",
+            "echo 'Ready to build secure systems...'"
+        ];
+
+        let commandIndex = 0;
+        let charIndex = 0;
+        const typedTextElement = document.getElementById("typed-text");
+
+        function typeCommand() {
+            if (charIndex < commands[commandIndex].length) {
+                typedTextElement.textContent += commands[commandIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(typeCommand, 70);
+            } else {
+                setTimeout(eraseCommand, 2000);
+            }
+        }
+
+        function eraseCommand() {
+            if (charIndex > 0) {
+                typedTextElement.textContent = commands[commandIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(eraseCommand, 40);
+            } else {
+                commandIndex = (commandIndex + 1) % commands.length;
+                setTimeout(typeCommand, 500);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            typeCommand();
+        });
+    </script>
+</body>
+</html>
